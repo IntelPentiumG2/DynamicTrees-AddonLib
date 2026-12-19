@@ -23,7 +23,7 @@ public class CobwebFruit extends Fruit {
     }
 
     @Override
-    protected FruitBlock makeBlock(Identifier id, Block.Properties properties) {
+    protected FruitBlock createBlock(Identifier id, Block.Properties properties) {
         return new FruitBlock(id, properties.noCollision(), this){
             @Override
             protected void entityInside(BlockState pState, Level pLevel, BlockPos pPos, Entity pEntity, InsideBlockEffectApplier pEffectApplier, boolean pIsPrecise) {

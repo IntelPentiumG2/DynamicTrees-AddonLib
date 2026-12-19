@@ -17,7 +17,7 @@ public class FallingFruit extends Fruit {
     }
 
     @Override
-    protected FruitBlock makeBlock(Identifier id, BlockBehaviour.Properties properties) {
+    protected FruitBlock createBlock(Identifier id, BlockBehaviour.Properties properties) {
         return new FallingFruitBlock(id, properties, this);
     }
 }

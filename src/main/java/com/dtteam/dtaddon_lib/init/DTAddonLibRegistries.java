@@ -49,7 +49,7 @@ public class DTAddonLibRegistries {
                     0.625f, 0.9375f, 0.625f);
 
     public static void setup() {
-        ShapeRegitries();
+        ShapeRegistries();
         DTAddonLibCapShapeRegistries.register();
     }
 
@@ -57,7 +57,7 @@ public class DTAddonLibRegistries {
         return SOUNDS.register(name, ()-> SoundEvent.createVariableRangeEvent(DynamicTreesAddonLib.location(name)));
     }
 
-    public static void ShapeRegitries() {
+    public static void ShapeRegistries() {
         CommonVoxelShapes.SHAPES.put(DynamicTreesAddonLib.location("dragon_fruit_cactus").toString(), DRAGON_FRUIT_CACTUS_SAPLING_SHAPE);
         CommonVoxelShapes.SHAPES.put(DynamicTreesAddonLib.location("banana_sapling").toString(), BANANA_SAPLING_SHAPE);
     }
@@ -123,10 +123,10 @@ public class DTAddonLibRegistries {
             event.registerType(DynamicTreesAddonLib.location("cobweb"), CobwebFruit.TYPE);
         }
     }
-//
+
     @SubscribeEvent
     public static void registerPodType(final TypeRegistryEvent<Pod> event) {
-        if (event.isEntryOfType(Pod.class)) {
+        if (event.isEntryOfType(Pod.class)){
             event.registerType(DynamicTreesAddonLib.location("palm"), PalmPod.TYPE);
             event.registerType(DynamicTreesAddonLib.location("falling_palm"), FallingPalmPod.TYPE);
         }

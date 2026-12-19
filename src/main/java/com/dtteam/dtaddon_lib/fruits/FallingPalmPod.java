@@ -16,8 +16,7 @@ public class FallingPalmPod extends Pod {
         super(registryName);
     }
 
-    @Override
-    protected PodBlock makeBlock(Identifier id, Block.Properties properties) {
+    protected PodBlock createBlock(Identifier id, Block.Properties properties) {
         return new FallingPodBlock(id, properties, this);
     }
 

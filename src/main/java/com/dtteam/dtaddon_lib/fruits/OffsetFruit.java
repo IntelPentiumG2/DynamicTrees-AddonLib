@@ -19,8 +19,7 @@ public class OffsetFruit extends Fruit {
         super(registryName);
     }
 
-    @Override
-    protected FruitBlock makeBlock(Identifier id, Block.Properties properties) {
+    protected FruitBlock createBlock(Identifier id, Block.Properties properties) {
         return new FruitBlock(id, properties, this){
             @Override
             public boolean isSupported(LevelReader world, BlockPos pos, BlockState state) {
